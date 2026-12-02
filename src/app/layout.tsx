@@ -13,6 +13,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preload" href="/assets/music.mp3" as="audio" type="audio/mpeg" />
+      </head>
       <body style={{ position: 'relative' }}>
         {children}
         

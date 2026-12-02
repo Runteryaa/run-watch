@@ -1,3 +1,5 @@
+import MusicPlayer from "./components/MusicPlayer";
+
 export default function Home() {
   return (
     <main
@@ -25,6 +27,7 @@ export default function Home() {
           Rana seni çok seviyorum bunu muhtemelen hiç görmeyeceksin ama iyiki hayatıma girmişsin iyiki sana aşık olmuşum
         </p>
       </div>
+      <MusicPlayer />
     </main>
   );
 }
