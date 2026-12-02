@@ -265,11 +265,14 @@ export default function MusicPlayer() {
         <button
           type="button"
           onClick={toggle}
-          aria-label="dokun"
+          className="music-fab music-fab--prompt"
+          aria-label="Müziğin sesini aç"
         >
+          <span aria-hidden="true" />
+          <span aria-hidden="true">
             ♫
           </span>
-          <span>{armed ? "dokun" : "Dokun"}</span>
+          <span>{armed ? "Dokun" : "dokun"}</span>
         </button>
       )}
     </>
