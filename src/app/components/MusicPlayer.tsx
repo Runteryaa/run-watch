@@ -269,7 +269,7 @@ export default function MusicPlayer() {
         >
             ♫
           </span>
-          <span>{armed ? "dokun" : "dokun"}</span>
+          <span>{armed ? "dokun" : "Dokun"}</span>
         </button>
       )}
     </>
